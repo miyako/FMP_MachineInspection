@@ -23,3 +23,6 @@ Thumbs.db
 
 # Staged components (fetched artifact; see references/dependencies.md)
 /Components/
+
+# original FileMaker source (third party; not redistributed)
+Source/
