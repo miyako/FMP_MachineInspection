@@ -73,3 +73,11 @@ must be wrapped: `New object("machine"; $entity)`.)
 correctly; a schema-level or doc-level "checklist" callout near the entity
 selection example would save the most common first-run mistake (schema
 validation passes either way, list stays empty, no error anywhere).
+
+### 3.5 4dlsp: void commands pass validation in expression position
+`If (CONFIRM(...))` compiles clean under `tool4d-lsp-stdio check-syntax` and
+runs without error (probe on 21.2 LTS 100694: the If silently follows the
+OK system variable), although CONFIRM is a procedure that returns nothing —
+the documented pattern is `CONFIRM(...)` then `If (OK=1)`. A return-value
+check for known-void commands in expression position would catch a whole
+class of silent bugs (`If (ALERT(...))` would presumably behave the same).

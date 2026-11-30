@@ -3,7 +3,8 @@
 var $item : cs.InspectionItemsEntity
 var $inspection : cs.InspectionsEntity
 
-If (CONFIRM("この機械と関連する点検項目・点検履歴をすべて削除しますか？"; "削除"; "キャンセル"))
+CONFIRM("この機械と関連する点検項目・点検履歴をすべて削除しますか？"; "削除"; "キャンセル")
+If (OK=1)
 	// children first: FKs are reject / delete
 	For each ($item; Form.machine.inspectionItems)
 		$item.results.all().drop().save()

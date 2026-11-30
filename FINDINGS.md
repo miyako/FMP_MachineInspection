@@ -52,8 +52,20 @@ Not the familiar 36-char form. Also: `autogenerate="true"` on a text (type 10)
 PK does **not** auto-fill a UUID at runtime — set ids explicitly.
 
 ### 2.4 Commands that don't exist under the expected name
-- `OK CONFIRM(...)` → "Missing expression"; the command is
-  `CONFIRM(message; okBtn; cancelBtn)`.
+- `OK CONFIRM(...)` → "Missing expression" — and the tempting rewrite
+  `If (CONFIRM(...))` is also wrong: CONFIRM is a **procedure** that sets the
+  OK system variable and returns nothing. The documented pattern is two
+  statements:
+  ```4d
+  CONFIRM(message; okBtn; cancelBtn)
+  If (OK=1)
+  	…
+  End if
+  ```
+  Empirically `If (CONFIRM(...))` does not raise a syntax or runtime error —
+  it silently evaluates (headless probe: follows the auto-answered OK value)
+  — and 4dlsp check-syntax does not flag it either. A void command in
+  expression position passes every gate.
 - `OBJECT SET DISABLED` → syntax error; use `OBJECT SET ENABLED(*; obj; False)`.
 
 ### 2.5 Selection/entity typing
