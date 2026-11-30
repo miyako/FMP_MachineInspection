@@ -1,0 +1,280 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 0,
+	"windowMinHeight": 0,
+	"windowMaxWidth": 32767,
+	"windowMaxHeight": 32767,
+	"rightMargin": 20,
+	"bottomMargin": 20,
+	"events": [
+		"onLoad"
+	],
+	"windowTitle": "点検を実施",
+	"destination": "detailScreen",
+	"method": "method.4dm",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"headerRect": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 640,
+					"height": 56,
+					"fill": "#2C3E50",
+					"stroke": "#2C3E50"
+				},
+				"headerTitle": {
+					"type": "text",
+					"text": "点検を実施",
+					"left": 20,
+					"top": 14,
+					"width": 200,
+					"height": 28,
+					"fontSize": 20,
+					"fontWeight": "bold",
+					"stroke": "#FFFFFF"
+				},
+				"lblMachine": {
+					"type": "text",
+					"text": "機械",
+					"left": 20,
+					"top": 74,
+					"width": 90,
+					"height": 20
+				},
+				"machineDrop": {
+					"type": "dropdown",
+					"dataSource": "Form.machineDrop",
+					"dataSourceTypeHint": "object",
+					"left": 110,
+					"top": 70,
+					"width": 260,
+					"height": 26
+				},
+				"lblTitle": {
+					"type": "text",
+					"text": "点検タイトル",
+					"left": 20,
+					"top": 114,
+					"width": 90,
+					"height": 20
+				},
+				"inpTitle": {
+					"type": "input",
+					"dataSource": "Form.title",
+					"dataSourceTypeHint": "text",
+					"left": 110,
+					"top": 110,
+					"width": 260,
+					"height": 24
+				},
+				"lblInspector": {
+					"type": "text",
+					"text": "点検者",
+					"left": 20,
+					"top": 154,
+					"width": 90,
+					"height": 20
+				},
+				"inpInspector": {
+					"type": "input",
+					"dataSource": "Form.inspector",
+					"dataSourceTypeHint": "text",
+					"left": 110,
+					"top": 150,
+					"width": 260,
+					"height": 24
+				},
+				"btnStart": {
+					"type": "button",
+					"text": "点検開始",
+					"left": 110,
+					"top": 190,
+					"width": 120,
+					"height": 30,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnStart.4dm"
+				},
+				"itemName": {
+					"type": "input",
+					"dataSource": "Form.currentItem.item.name",
+					"dataSourceTypeHint": "text",
+					"left": 20,
+					"top": 244,
+					"width": 420,
+					"height": 30,
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true,
+					"fontSize": 18,
+					"fontWeight": "bold"
+				},
+				"itemDescription": {
+					"type": "input",
+					"dataSource": "Form.currentItem.item.description",
+					"dataSourceTypeHint": "text",
+					"left": 20,
+					"top": 280,
+					"width": 420,
+					"height": 60,
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true,
+					"multiline": "automatic",
+					"wordwrap": "automatic"
+				},
+				"itemPhoto": {
+					"type": "input",
+					"dataSource": "Form.currentItem.item.photo",
+					"dataSourceTypeHint": "picture",
+					"left": 460,
+					"top": 244,
+					"width": 160,
+					"height": 120,
+					"enterable": false,
+					"pictureFormat": "proportionalCenter"
+				},
+				"btnOK": {
+					"type": "button",
+					"text": "OK",
+					"left": 20,
+					"top": 356,
+					"width": 200,
+					"height": 48,
+					"style": "flat",
+					"fontSize": 16,
+					"fontWeight": "bold",
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnOK.4dm"
+				},
+				"btnNG": {
+					"type": "button",
+					"text": "NG",
+					"left": 240,
+					"top": 356,
+					"width": 200,
+					"height": 48,
+					"style": "flat",
+					"fontSize": 16,
+					"fontWeight": "bold",
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnNG.4dm"
+				},
+				"progressText": {
+					"type": "input",
+					"dataSource": "Form.progressText",
+					"dataSourceTypeHint": "text",
+					"left": 460,
+					"top": 364,
+					"width": 160,
+					"height": 32,
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true,
+					"textAlign": "center",
+					"fontSize": 16
+				},
+				"lblMemo": {
+					"type": "text",
+					"text": "点検備考",
+					"left": 20,
+					"top": 428,
+					"width": 90,
+					"height": 20
+				},
+				"inpMemo": {
+					"type": "input",
+					"dataSource": "Form.currentItem.memo",
+					"dataSourceTypeHint": "text",
+					"left": 110,
+					"top": 424,
+					"width": 330,
+					"height": 80,
+					"multiline": "automatic",
+					"wordwrap": "automatic"
+				},
+				"lblPhoto": {
+					"type": "text",
+					"text": "画像（NG時）",
+					"left": 460,
+					"top": 400,
+					"width": 160,
+					"height": 20
+				},
+				"inpPhoto": {
+					"type": "input",
+					"dataSource": "Form.currentItem.photo",
+					"dataSourceTypeHint": "picture",
+					"left": 460,
+					"top": 424,
+					"width": 160,
+					"height": 110,
+					"pictureFormat": "proportionalCenter"
+				},
+				"btnPrev": {
+					"type": "button",
+					"text": "前へ",
+					"left": 20,
+					"top": 540,
+					"width": 90,
+					"height": 32,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnPrev.4dm"
+				},
+				"btnNext": {
+					"type": "button",
+					"text": "次へ",
+					"left": 120,
+					"top": 540,
+					"width": 90,
+					"height": 32,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnNext.4dm"
+				},
+				"btnFinish": {
+					"type": "button",
+					"text": "完了",
+					"left": 440,
+					"top": 540,
+					"width": 90,
+					"height": 32,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnFinish.4dm"
+				},
+				"btnCancel": {
+					"type": "button",
+					"text": "キャンセル",
+					"left": 540,
+					"top": 540,
+					"width": 90,
+					"height": 32,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnCancel.4dm"
+				}
+			}
+		}
+	]
+}

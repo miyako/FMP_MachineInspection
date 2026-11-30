@@ -1,0 +1,87 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 0,
+	"windowMinHeight": 0,
+	"windowMaxWidth": 32767,
+	"windowMaxHeight": 32767,
+	"rightMargin": 20,
+	"bottomMargin": 20,
+	"events": ["onLoad"],
+	"windowTitle": "About",
+	"destination": "detailScreen",
+	"method": "method.4dm",
+	"pages": [
+		{ "objects": {} },
+		{
+			"objects": {
+				"appTitle": {
+					"type": "text",
+					"text": "機械点検システム",
+					"left": 0,
+					"top": 60,
+					"width": 480,
+					"height": 40,
+					"textAlign": "center",
+					"fontSize": 24,
+					"fontWeight": "bold"
+				},
+				"versionText": {
+					"type": "text",
+					"text": "Version 5.0 (4D port) — original: Claris sample app 0141 (FileMaker)",
+					"left": 0,
+					"top": 110,
+					"width": 480,
+					"height": 20,
+					"textAlign": "center",
+					"fontSize": 12
+				},
+				"companyLabel": {
+					"type": "text",
+					"text": "提供",
+					"left": 120,
+					"top": 180,
+					"width": 60,
+					"height": 20,
+					"textAlign": "right"
+				},
+				"companyText": {
+					"type": "input",
+					"dataSource": "Form.companyName",
+					"dataSourceTypeHint": "text",
+					"left": 190,
+					"top": 176,
+					"width": 220,
+					"height": 24,
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true
+				},
+				"noteText": {
+					"type": "text",
+					"text": "機械・点検項目・点検履歴を管理するサンプルアプリケーションです。",
+					"left": 0,
+					"top": 240,
+					"width": 480,
+					"height": 20,
+					"textAlign": "center",
+					"fontSize": 12
+				},
+				"btnClose": {
+					"type": "button",
+					"text": "閉じる",
+					"left": 200,
+					"top": 300,
+					"width": 80,
+					"height": 32,
+					"events": ["onClick"],
+					"action": "cancel"
+				}
+			}
+		}
+	]
+}

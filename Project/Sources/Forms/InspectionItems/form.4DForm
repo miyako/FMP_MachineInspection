@@ -1,0 +1,142 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 0,
+	"windowMinHeight": 0,
+	"windowMaxWidth": 32767,
+	"windowMaxHeight": 32767,
+	"rightMargin": 20,
+	"bottomMargin": 20,
+	"events": ["onLoad"],
+	"windowTitle": "点検項目一覧",
+	"destination": "detailScreen",
+	"method": "method.4dm",
+	"pages": [
+		{ "objects": {} },
+		{
+			"objects": {
+				"headerRect": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 720,
+					"height": 56,
+					"fill": "#2C3E50",
+					"stroke": "#2C3E50"
+				},
+				"headerTitle": {
+					"type": "text",
+					"text": "点検項目一覧",
+					"left": 20,
+					"top": 14,
+					"width": 220,
+					"height": 28,
+					"fontSize": 20,
+					"fontWeight": "bold",
+					"stroke": "#FFFFFF"
+				},
+				"machineDrop": {
+					"type": "dropdown",
+					"dataSource": "Form.machineDrop",
+					"dataSourceTypeHint": "object",
+					"left": 440,
+					"top": 14,
+					"width": 260,
+					"height": 26,
+					"events": ["onClick"],
+					"method": "ObjectMethods/machineDrop.4dm"
+				},
+				"itemList": {
+					"type": "listbox",
+					"left": 20,
+					"top": 72,
+					"width": 680,
+					"height": 372,
+					"resizingMode": "legacy",
+					"currentItemSource": "Form.selectedItem",
+					"events": ["onDoubleClick"],
+					"method": "ObjectMethods/itemList.4dm",
+					"columns": [
+						{
+							"name": "colMachine",
+							"dataSource": "This.machine.name",
+							"width": 160,
+							"minWidth": 100,
+							"truncateMode": "none",
+							"header": { "name": "hdrMachine", "text": "機械名" }
+						},
+						{
+							"name": "colName",
+							"dataSource": "This.name",
+							"width": 180,
+							"minWidth": 120,
+							"truncateMode": "none",
+							"header": { "name": "hdrName", "text": "点検箇所名" }
+						},
+						{
+							"name": "colDescription",
+							"dataSource": "This.description",
+							"width": 240,
+							"minWidth": 120,
+							"truncateMode": "none",
+							"header": { "name": "hdrDescription", "text": "説明" }
+						},
+						{
+							"name": "colSortOrder",
+							"dataSource": "This.sortOrder",
+							"width": 60,
+							"minWidth": 50,
+							"truncateMode": "none",
+							"horizontalAlignment": "center",
+							"header": { "name": "hdrSortOrder", "text": "並び順" }
+						}
+					]
+				},
+				"btnAdd": {
+					"type": "button",
+					"text": "追加",
+					"left": 20,
+					"top": 460,
+					"width": 90,
+					"height": 32,
+					"events": ["onClick"],
+					"method": "ObjectMethods/btnAdd.4dm"
+				},
+				"btnEdit": {
+					"type": "button",
+					"text": "編集",
+					"left": 120,
+					"top": 460,
+					"width": 90,
+					"height": 32,
+					"events": ["onClick"],
+					"method": "ObjectMethods/btnEdit.4dm"
+				},
+				"btnDelete": {
+					"type": "button",
+					"text": "削除",
+					"left": 220,
+					"top": 460,
+					"width": 90,
+					"height": 32,
+					"events": ["onClick"],
+					"method": "ObjectMethods/btnDelete.4dm"
+				},
+				"btnMenu": {
+					"type": "button",
+					"text": "メニュー",
+					"left": 620,
+					"top": 460,
+					"width": 80,
+					"height": 32,
+					"events": ["onClick"],
+					"method": "ObjectMethods/btnMenu.4dm"
+				}
+			}
+		}
+	]
+}

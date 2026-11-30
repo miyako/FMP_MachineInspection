@@ -1,0 +1,18 @@
+// 削除 — delete the machine (and its items, inspections, results)
+
+var $item : cs.InspectionItemsEntity
+var $inspection : cs.InspectionsEntity
+
+If (CONFIRM("この機械と関連する点検項目・点検履歴をすべて削除しますか？"; "削除"; "キャンセル"))
+	// children first: FKs are reject / delete
+	For each ($item; Form.machine.inspectionItems)
+		$item.results.all().drop().save()
+	End for each 
+	Form.machine.inspectionItems.drop().save()
+	For each ($inspection; Form.machine.inspections)
+		$inspection.results.all().drop().save()
+	End for each 
+	Form.machine.inspections.drop().save()
+	Form.machine.drop()
+	CANCEL
+End if 

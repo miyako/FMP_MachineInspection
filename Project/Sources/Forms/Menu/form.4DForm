@@ -1,0 +1,140 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 0,
+	"windowMinHeight": 0,
+	"windowMaxWidth": 32767,
+	"windowMaxHeight": 32767,
+	"rightMargin": 0,
+	"bottomMargin": 0,
+	"events": [
+		"onLoad"
+	],
+	"windowTitle": "機械点検システム",
+	"destination": "detailScreen",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"bg": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 480,
+					"height": 620,
+					"fill": "#2C3E50",
+					"stroke": "#2C3E50"
+				},
+				"titleLabel": {
+					"type": "text",
+					"text": "機械点検システム",
+					"left": 0,
+					"top": 90,
+					"width": 480,
+					"height": 48,
+					"textAlign": "center",
+					"fontSize": 28,
+					"fontWeight": "bold",
+					"stroke": "#FFFFFF"
+				},
+				"subtitleLabel": {
+					"type": "text",
+					"text": "機械の点検を一元管理します",
+					"left": 0,
+					"top": 148,
+					"width": 480,
+					"height": 24,
+					"textAlign": "center",
+					"fontSize": 13,
+					"stroke": "#B0BEC5"
+				},
+				"btnMachines": {
+					"type": "button",
+					"text": "機械一覧",
+					"left": 100,
+					"top": 220,
+					"width": 280,
+					"height": 44,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnMachines.4dm"
+				},
+				"btnItems": {
+					"type": "button",
+					"text": "点検項目一覧",
+					"left": 100,
+					"top": 276,
+					"width": 280,
+					"height": 44,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnItems.4dm"
+				},
+				"btnRun": {
+					"type": "button",
+					"text": "点検を実施",
+					"left": 100,
+					"top": 332,
+					"width": 280,
+					"height": 44,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnRun.4dm"
+				},
+				"btnHistory": {
+					"type": "button",
+					"text": "点検履歴一覧",
+					"left": 100,
+					"top": 388,
+					"width": 280,
+					"height": 44,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnHistory.4dm"
+				},
+				"btnAbout": {
+					"type": "button",
+					"text": "About",
+					"left": 100,
+					"top": 444,
+					"width": 280,
+					"height": 44,
+					"events": [
+						"onClick"
+					],
+					"method": "ObjectMethods/btnAbout.4dm"
+				},
+				"btnClose": {
+					"type": "button",
+					"text": "閉じる",
+					"left": 392,
+					"top": 16,
+					"width": 72,
+					"height": 28,
+					"action": "cancel"
+				},
+				"versionLabel": {
+					"type": "text",
+					"text": "4D port of Claris sample app 0141 (FileMaker 機械点検システム)",
+					"left": 0,
+					"top": 584,
+					"width": 480,
+					"height": 20,
+					"textAlign": "center",
+					"fontSize": 11,
+					"stroke": "#90A4AE"
+				}
+			}
+		}
+	]
+}

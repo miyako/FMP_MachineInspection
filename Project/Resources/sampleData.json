@@ -1,0 +1,1213 @@
+{
+	"answerChoices": [
+		{
+			"id": "D33067D1-2789-41D1-9832-2E2E138616AC",
+			"label": "OK",
+			"code": 1,
+			"createdAt": "2024-02-16 20:10:14",
+			"modifiedAt": "2024-02-16 20:10:31"
+		},
+		{
+			"id": "1EA48486-9F21-45BB-B148-D01B8FDC6C3E",
+			"label": "NG",
+			"code": 999,
+			"createdAt": "2024-02-16 20:10:14",
+			"modifiedAt": "2024-02-16 20:10:35"
+		}
+	],
+	"machines": [
+		{
+			"id": "A1A4A5A7-B8E6-4182-AEC8-E73F0CBA51C1",
+			"name": "工業用　縫製ミシン",
+			"model": "DA2134",
+			"location": "第一工場",
+			"manufacturer": "メーカー名1",
+			"contact": "佐々木",
+			"notes": "縫製用のミシンです。",
+			"createdAt": "2023-08-23 17:23:46",
+			"modifiedAt": "2024-03-08 14:30:40"
+		},
+		{
+			"id": "5F47D4FC-CE29-4D8D-BB26-C3F5EF3F7CF2",
+			"name": "ポンプA",
+			"model": "PA-123",
+			"location": "工場1階",
+			"manufacturer": "メーカーA",
+			"contact": "",
+			"notes": "定期点検済",
+			"createdAt": "2024-03-08 14:20:04",
+			"modifiedAt": "2024-03-08 14:20:04"
+		},
+		{
+			"id": "36962783-747E-4A73-93FC-2E6D86E6B57F",
+			"name": "コンベアB",
+			"model": "CB-456",
+			"location": "工場2階",
+			"manufacturer": "メーカーB",
+			"contact": "",
+			"notes": "修理必要",
+			"createdAt": "2024-03-08 14:20:04",
+			"modifiedAt": "2024-03-08 14:20:04"
+		},
+		{
+			"id": "C068CFA5-C5C8-43FC-99CF-20D95FD9C288",
+			"name": "ミキサーC",
+			"model": "MC-789",
+			"location": "材料室",
+			"manufacturer": "メーカーC",
+			"contact": "",
+			"notes": "状態良好",
+			"createdAt": "2024-03-08 14:20:04",
+			"modifiedAt": "2024-03-08 14:20:04"
+		},
+		{
+			"id": "503DD049-4F63-400F-BE06-A8B45807FB2D",
+			"name": "発電機D",
+			"model": "GD-101",
+			"location": "発電所",
+			"manufacturer": "メーカーD",
+			"contact": "",
+			"notes": "交換推奨",
+			"createdAt": "2024-03-08 14:20:04",
+			"modifiedAt": "2024-03-08 14:20:04"
+		},
+		{
+			"id": "8F52836C-15A1-4E7B-9284-A02BFE48A1C4",
+			"name": "エレベータE",
+			"model": "EE-202",
+			"location": "ビル1階",
+			"manufacturer": "メーカーE",
+			"contact": "",
+			"notes": "検査予定",
+			"createdAt": "2024-03-08 14:20:04",
+			"modifiedAt": "2024-03-08 14:20:04"
+		},
+		{
+			"id": "39E24B3E-5537-4098-B91A-29E151C9DAFE",
+			"name": "ロボットアームF",
+			"model": "RAF-303",
+			"location": "組立ライン",
+			"manufacturer": "メーカーF",
+			"contact": "",
+			"notes": "無事故運用",
+			"createdAt": "2024-03-08 14:20:04",
+			"modifiedAt": "2024-03-08 14:20:04"
+		},
+		{
+			"id": "B0EF1724-1610-4A11-ADA5-3BBCB678D01E",
+			"name": "冷却装置G",
+			"model": "CG-404",
+			"location": "冷却室",
+			"manufacturer": "メーカーG",
+			"contact": "",
+			"notes": "冷却効率低下",
+			"createdAt": "2024-03-08 14:20:04",
+			"modifiedAt": "2024-03-08 14:20:04"
+		},
+		{
+			"id": "40982215-7B2D-443A-8622-DEE491279890",
+			"name": "ボイラーH",
+			"model": "BH-505",
+			"location": "ボイラー室",
+			"manufacturer": "メーカーH",
+			"contact": "",
+			"notes": "安全バルブ点検",
+			"createdAt": "2024-03-08 14:20:04",
+			"modifiedAt": "2024-03-08 14:20:04"
+		},
+		{
+			"id": "2626E501-F6BF-44BF-9F88-A32A1132DF8A",
+			"name": "フィルターI",
+			"model": "FI-606",
+			"location": "水処理施設",
+			"manufacturer": "メーカーI",
+			"contact": "",
+			"notes": "フィルター交換必要",
+			"createdAt": "2024-03-08 14:20:04",
+			"modifiedAt": "2024-03-08 14:20:04"
+		},
+		{
+			"id": "4F915ACD-6133-4D5D-AF5C-3F4F1B0DB4CF",
+			"name": "コンプレッサJ",
+			"model": "CJ-707",
+			"location": "工場1階",
+			"manufacturer": "メーカーJ",
+			"contact": "",
+			"notes": "オイル漏れ",
+			"createdAt": "2024-03-08 14:20:04",
+			"modifiedAt": "2024-03-08 14:20:04"
+		}
+	],
+	"inspectionItems": [
+		{
+			"id": "E34F22A2-EDCD-431C-965A-2ADD7333564D",
+			"machineID": "A1A4A5A7-B8E6-4182-AEC8-E73F0CBA51C1",
+			"name": "水道管部部分",
+			"description": "水道管に結露がないか、確認する",
+			"notes": "",
+			"sortOrder": 1,
+			"createdAt": "2023-08-24 12:59:32",
+			"modifiedAt": "2024-03-22 13:27:53"
+		},
+		{
+			"id": "49C71AFE-57D3-4257-999B-EC40C88539CD",
+			"machineID": "A1A4A5A7-B8E6-4182-AEC8-E73F0CBA51C1",
+			"name": "圧力計の確認",
+			"description": "データの上限下限値を確認して判断",
+			"notes": "",
+			"sortOrder": 5,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-22 13:27:53"
+		},
+		{
+			"id": "D8F90DBD-D116-43D3-82C7-9AF4EFF92D62",
+			"machineID": "5F47D4FC-CE29-4D8D-BB26-C3F5EF3F7CF2",
+			"name": "漏れ検査",
+			"description": "正しく動くがどうか",
+			"notes": "",
+			"sortOrder": 5,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-22 14:07:04"
+		},
+		{
+			"id": "16AA8F21-9572-4B50-8304-57632B490CDA",
+			"machineID": "36962783-747E-4A73-93FC-2E6D86E6B57F",
+			"name": "ノイズレベル測定",
+			"description": "数値をを確認して点検",
+			"notes": "",
+			"sortOrder": 5,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:34:01"
+		},
+		{
+			"id": "2A7B4DFF-DAC8-49A2-9D54-7A13F42F7E22",
+			"machineID": "C068CFA5-C5C8-43FC-99CF-20D95FD9C288",
+			"name": "振動テスト",
+			"description": "正しく動くがどうか",
+			"notes": "",
+			"sortOrder": 5,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:32:24"
+		},
+		{
+			"id": "EC97A21F-70FE-42C9-BBD7-052A87E35539",
+			"machineID": "503DD049-4F63-400F-BE06-A8B45807FB2D",
+			"name": "温度監視",
+			"description": "数値をを確認して点検",
+			"notes": "",
+			"sortOrder": 5,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:33:57"
+		},
+		{
+			"id": "C0122EBF-E395-4491-956B-1905FD2062D5",
+			"machineID": "8F52836C-15A1-4E7B-9284-A02BFE48A1C4",
+			"name": "ベルト緊張度チェック",
+			"description": "正しく動くがどうか",
+			"notes": "",
+			"sortOrder": 5,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:32:48"
+		},
+		{
+			"id": "32C2FBB5-1787-494A-BD37-17441147470D",
+			"machineID": "39E24B3E-5537-4098-B91A-29E151C9DAFE",
+			"name": "ローラー回転確認",
+			"description": "正しく動くがどうか",
+			"notes": "",
+			"sortOrder": 4,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:33:10"
+		},
+		{
+			"id": "1156F54C-B932-4106-B688-F9BFEEAFDF37",
+			"machineID": "B0EF1724-1610-4A11-ADA5-3BBCB678D01E",
+			"name": "モーター音検査",
+			"description": "音を数値で確認",
+			"notes": "",
+			"sortOrder": 4,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:36:10"
+		},
+		{
+			"id": "770F051F-D10B-4FB2-B5A1-E90799224FC2",
+			"machineID": "40982215-7B2D-443A-8622-DEE491279890",
+			"name": "センサー機能テスト",
+			"description": "数値をを確認して点検",
+			"notes": "",
+			"sortOrder": 4,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:33:46"
+		},
+		{
+			"id": "61575803-6F90-49FC-9592-CFECEE4574C7",
+			"machineID": "2626E501-F6BF-44BF-9F88-A32A1132DF8A",
+			"name": "安全装置検証",
+			"description": "正しく動くかどうか確認",
+			"notes": "",
+			"sortOrder": 1,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:35:51"
+		},
+		{
+			"id": "8E709BEC-858E-418C-B7E5-2E04FCF81C2F",
+			"machineID": "4F915ACD-6133-4D5D-AF5C-3F4F1B0DB4CF",
+			"name": "接続端子の点検",
+			"description": "正しく動くかどうか確認",
+			"notes": "",
+			"sortOrder": 1,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:35:41"
+		},
+		{
+			"id": "8B3209AE-EE23-460E-90CE-5BB86E6C6918",
+			"machineID": "5F47D4FC-CE29-4D8D-BB26-C3F5EF3F7CF2",
+			"name": "バッテリー容量チェック",
+			"description": "容量を確認して点検",
+			"notes": "",
+			"sortOrder": 2,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-22 14:07:04"
+		},
+		{
+			"id": "85190356-29E3-4B76-A5D2-A947409A59E4",
+			"machineID": "36962783-747E-4A73-93FC-2E6D86E6B57F",
+			"name": "液面計の検査",
+			"description": "数値をを確認して点検",
+			"notes": "",
+			"sortOrder": 1,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:34:01"
+		},
+		{
+			"id": "F69E0CAA-0E6D-401A-9F7B-B9D098475502",
+			"machineID": "C068CFA5-C5C8-43FC-99CF-20D95FD9C288",
+			"name": "フィルター状態確認",
+			"description": "綺麗かどうか確認",
+			"notes": "",
+			"sortOrder": 1,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:32:24"
+		},
+		{
+			"id": "1E4440FD-6AE0-4D85-83B1-783C773A1E1E",
+			"machineID": "503DD049-4F63-400F-BE06-A8B45807FB2D",
+			"name": "油圧テスト",
+			"description": "正しく動くがどうか",
+			"notes": "",
+			"sortOrder": 1,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:32:40"
+		},
+		{
+			"id": "71110B34-16EA-4172-BA70-2B4D343C0530",
+			"machineID": "8F52836C-15A1-4E7B-9284-A02BFE48A1C4",
+			"name": "エアフィルター清掃",
+			"description": "綺麗かどうか",
+			"notes": "",
+			"sortOrder": 1,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:32:48"
+		},
+		{
+			"id": "650543CF-1684-4FE1-A0B7-29B3FAB6AB7B",
+			"machineID": "39E24B3E-5537-4098-B91A-29E151C9DAFE",
+			"name": "配線確認",
+			"description": "亀裂などがないかどうか確認",
+			"notes": "",
+			"sortOrder": 1,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:33:10"
+		},
+		{
+			"id": "A7344D48-BF2A-4389-AA2C-A0C9CE2033EE",
+			"machineID": "B0EF1724-1610-4A11-ADA5-3BBCB678D01E",
+			"name": "制御システム検証",
+			"description": "正しく動くかどうか確認",
+			"notes": "",
+			"sortOrder": 1,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:36:10"
+		},
+		{
+			"id": "06BEDBE9-233E-4E51-B30B-1CF2515E29DB",
+			"machineID": "40982215-7B2D-443A-8622-DEE491279890",
+			"name": "緊急停止機能テスト",
+			"description": "正しく動くかどうか確認",
+			"notes": "",
+			"sortOrder": 1,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:35:53"
+		},
+		{
+			"id": "FDEC4441-6765-42E2-BA26-D91F30043E89",
+			"machineID": "2626E501-F6BF-44BF-9F88-A32A1132DF8A",
+			"name": "照明装置の検査",
+			"description": "正しく動くかどうか確認",
+			"notes": "",
+			"sortOrder": 2,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:35:51"
+		},
+		{
+			"id": "02A5D3C1-9576-4995-AE30-196F44ADB791",
+			"machineID": "4F915ACD-6133-4D5D-AF5C-3F4F1B0DB4CF",
+			"name": "ケーブルの摩耗チェック",
+			"description": "消耗度を確認",
+			"notes": "",
+			"sortOrder": 2,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:35:41"
+		},
+		{
+			"id": "AD312ED9-87F6-4001-B635-4FFE782CCEB2",
+			"machineID": "A1A4A5A7-B8E6-4182-AEC8-E73F0CBA51C1",
+			"name": "スイッチ操作性テスト",
+			"description": "正しく動くがどうか",
+			"notes": "",
+			"sortOrder": 4,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-22 13:27:53"
+		},
+		{
+			"id": "67189643-2B62-4EE4-B776-ADF6BFF47397",
+			"machineID": "5F47D4FC-CE29-4D8D-BB26-C3F5EF3F7CF2",
+			"name": "排気システムチェック",
+			"description": "正しく動くがどうか",
+			"notes": "",
+			"sortOrder": 1,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-22 14:07:04"
+		},
+		{
+			"id": "0D68DD33-C714-47EE-86FD-3C9B7C19B0BB",
+			"machineID": "36962783-747E-4A73-93FC-2E6D86E6B57F",
+			"name": "充電システム確認",
+			"description": "正しく動くがどうか",
+			"notes": "",
+			"sortOrder": 2,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:32:15"
+		},
+		{
+			"id": "4EB856D3-AB80-44FF-BD89-D0ABFAF2F7A2",
+			"machineID": "C068CFA5-C5C8-43FC-99CF-20D95FD9C288",
+			"name": "通信機能の検証",
+			"description": "正しく動くがどうか",
+			"notes": "",
+			"sortOrder": 2,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:32:24"
+		},
+		{
+			"id": "6B1A050E-E45B-4FC0-B347-BA03704B32FF",
+			"machineID": "503DD049-4F63-400F-BE06-A8B45807FB2D",
+			"name": "ソフトウェアバージョン確認",
+			"description": "アップデートがないかどうかも含めて確認",
+			"notes": "",
+			"sortOrder": 2,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:32:40"
+		},
+		{
+			"id": "83C5D281-CB93-4462-9D6E-C6BD8A5249BE",
+			"machineID": "8F52836C-15A1-4E7B-9284-A02BFE48A1C4",
+			"name": "動作精度検証",
+			"description": "数値をを確認して点検",
+			"notes": "",
+			"sortOrder": 2,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:33:55"
+		},
+		{
+			"id": "3D52F1A5-E920-4B58-8A13-EEAA8C300DD5",
+			"machineID": "39E24B3E-5537-4098-B91A-29E151C9DAFE",
+			"name": "クリーニング状態評価",
+			"description": "きれいかどうか確認",
+			"notes": "",
+			"sortOrder": 2,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:33:10"
+		},
+		{
+			"id": "554496BD-BACA-433F-B304-32F69C46DE9A",
+			"machineID": "B0EF1724-1610-4A11-ADA5-3BBCB678D01E",
+			"name": "冷却システム検査",
+			"description": "正しく動くかどうか確認",
+			"notes": "",
+			"sortOrder": 2,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:36:10"
+		},
+		{
+			"id": "7BA3C7D6-32BD-4CD2-93B2-42D5EA4A3DFC",
+			"machineID": "40982215-7B2D-443A-8622-DEE491279890",
+			"name": "排水システムチェック",
+			"description": "数値をを確認して点検",
+			"notes": "",
+			"sortOrder": 2,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:33:46"
+		},
+		{
+			"id": "6ACEFF29-4636-47C9-BEB5-AF8F8183893B",
+			"machineID": "2626E501-F6BF-44BF-9F88-A32A1132DF8A",
+			"name": "燃料供給システム点検",
+			"description": "正しく動くかどうか確認",
+			"notes": "",
+			"sortOrder": 3,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:35:51"
+		},
+		{
+			"id": "09A34998-76E9-4BB9-8E80-D5AC6B657F86",
+			"machineID": "4F915ACD-6133-4D5D-AF5C-3F4F1B0DB4CF",
+			"name": "電気接続の安全性確認",
+			"description": "正しく動くかどうか確認",
+			"notes": "",
+			"sortOrder": 3,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:35:41"
+		},
+		{
+			"id": "FB4EC8AE-0F90-4FB2-BE3B-5E41E08E4D09",
+			"machineID": "A1A4A5A7-B8E6-4182-AEC8-E73F0CBA51C1",
+			"name": "運転データ記録検証",
+			"description": "データの上限下限値を確認して判断",
+			"notes": "",
+			"sortOrder": 2,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-22 13:27:53"
+		},
+		{
+			"id": "156A4A7B-E718-4BFC-8B2A-F012F4443797",
+			"machineID": "5F47D4FC-CE29-4D8D-BB26-C3F5EF3F7CF2",
+			"name": "ブレーキシステムテスト",
+			"description": "正しく動くがどうか",
+			"notes": "",
+			"sortOrder": 3,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-22 14:07:04"
+		},
+		{
+			"id": "C79B7ADA-143B-442C-92B7-D9A64F61CF6E",
+			"machineID": "36962783-747E-4A73-93FC-2E6D86E6B57F",
+			"name": "負荷テスト",
+			"description": "正しく動くがどうか",
+			"notes": "",
+			"sortOrder": 3,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:32:15"
+		},
+		{
+			"id": "F19F854F-F79E-457F-B651-FAA1A195AAA2",
+			"machineID": "C068CFA5-C5C8-43FC-99CF-20D95FD9C288",
+			"name": "過熱防止機能チェック",
+			"description": "正しく動くがどうか",
+			"notes": "",
+			"sortOrder": 3,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:32:24"
+		},
+		{
+			"id": "786C947D-FB0F-46EA-BB3F-FBDE97F50473",
+			"machineID": "503DD049-4F63-400F-BE06-A8B45807FB2D",
+			"name": "保護カバーの点検",
+			"description": "綺麗かどうか",
+			"notes": "",
+			"sortOrder": 3,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:32:40"
+		},
+		{
+			"id": "6BD52670-BB66-4594-8479-24D318BA9DAC",
+			"machineID": "8F52836C-15A1-4E7B-9284-A02BFE48A1C4",
+			"name": "音響シグナル機能テスト",
+			"description": "数値をを確認して点検",
+			"notes": "",
+			"sortOrder": 3,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:33:55"
+		},
+		{
+			"id": "5BD49533-2FBF-4B2C-A318-FBD5D1C2205A",
+			"machineID": "39E24B3E-5537-4098-B91A-29E151C9DAFE",
+			"name": "表示装置の確認",
+			"description": "正しく動くがどうか",
+			"notes": "",
+			"sortOrder": 3,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:33:10"
+		},
+		{
+			"id": "FC89BF12-886D-4FAE-896C-D8FB8E560B39",
+			"machineID": "B0EF1724-1610-4A11-ADA5-3BBCB678D01E",
+			"name": "リモートコントロール機能検証",
+			"description": "正しく動くかどうか確認",
+			"notes": "",
+			"sortOrder": 3,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:36:10"
+		},
+		{
+			"id": "4F692B89-9F18-4A6F-96DA-A3C52413CDDC",
+			"machineID": "40982215-7B2D-443A-8622-DEE491279890",
+			"name": "パワーサプライチェック",
+			"description": "数値をを確認して点検",
+			"notes": "",
+			"sortOrder": 3,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:33:46"
+		},
+		{
+			"id": "23BF7930-EDAB-4962-887E-F6A731B94873",
+			"machineID": "2626E501-F6BF-44BF-9F88-A32A1132DF8A",
+			"name": "断熱材の状態評価",
+			"description": "消耗度を確認",
+			"notes": "",
+			"sortOrder": 4,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:35:51"
+		},
+		{
+			"id": "663AD24F-C31F-45B0-B09B-9E64178B151C",
+			"machineID": "4F915ACD-6133-4D5D-AF5C-3F4F1B0DB4CF",
+			"name": "ボルト・ナットの締め付け確認",
+			"description": "消耗度を確認",
+			"notes": "",
+			"sortOrder": 4,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:35:41"
+		},
+		{
+			"id": "A8E54BBB-EE5B-4B03-9282-A00C2DDE22C3",
+			"machineID": "A1A4A5A7-B8E6-4182-AEC8-E73F0CBA51C1",
+			"name": "基盤の清掃",
+			"description": "綺麗かどうか",
+			"notes": "",
+			"sortOrder": 3,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-22 13:27:53"
+		},
+		{
+			"id": "0F377416-2C1B-4AF9-8CE1-60E591D28DD3",
+			"machineID": "5F47D4FC-CE29-4D8D-BB26-C3F5EF3F7CF2",
+			"name": "冷媒レベルの確認",
+			"description": "数値をを確認して点検",
+			"notes": "",
+			"sortOrder": 4,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-22 14:07:04"
+		},
+		{
+			"id": "460D0237-E5FA-486D-8892-5389EDEBC65A",
+			"machineID": "36962783-747E-4A73-93FC-2E6D86E6B57F",
+			"name": "圧縮機の検査",
+			"description": "正しく動くがどうか",
+			"notes": "",
+			"sortOrder": 4,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:32:15"
+		},
+		{
+			"id": "28553C39-66AD-41CA-A7B7-9AC3D1E58E46",
+			"machineID": "C068CFA5-C5C8-43FC-99CF-20D95FD9C288",
+			"name": "排気ファンの確認",
+			"description": "正しく動くがどうか",
+			"notes": "",
+			"sortOrder": 4,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:32:24"
+		},
+		{
+			"id": "06C9FE2A-C82A-4C1C-A0CB-6A1367D235CF",
+			"machineID": "503DD049-4F63-400F-BE06-A8B45807FB2D",
+			"name": "加熱要素の検査",
+			"description": "正しく動くがどうか",
+			"notes": "",
+			"sortOrder": 4,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:32:40"
+		},
+		{
+			"id": "D3E3FDEF-8524-47D9-9398-3A05B52795B3",
+			"machineID": "8F52836C-15A1-4E7B-9284-A02BFE48A1C4",
+			"name": "照明システムの整合性チェック",
+			"description": "数値をを確認して点検",
+			"notes": "",
+			"sortOrder": 4,
+			"createdAt": "2024-03-08 14:26:05",
+			"modifiedAt": "2024-03-08 14:33:55"
+		}
+	],
+	"inspections": [
+		{
+			"id": "E8049A80-3D21-4617-8288-4E7B9478E821",
+			"machineID": "A1A4A5A7-B8E6-4182-AEC8-E73F0CBA51C1",
+			"title": "定期点検",
+			"inspector": "点検者1",
+			"status": "完了",
+			"okCount": 0,
+			"ngCount": 0,
+			"itemCount": 0,
+			"createdAt": "2024-03-22 13:56:34",
+			"modifiedAt": "2024-03-22 13:56:43"
+		},
+		{
+			"id": "24753FBC-15F0-4F73-9A0A-6AFA04071A71",
+			"machineID": "A1A4A5A7-B8E6-4182-AEC8-E73F0CBA51C1",
+			"title": "週次点検",
+			"inspector": "点検者2",
+			"status": "完了",
+			"okCount": 0,
+			"ngCount": 0,
+			"itemCount": 0,
+			"createdAt": "2024-03-22 13:57:10",
+			"modifiedAt": "2024-03-22 13:57:29"
+		},
+		{
+			"id": "126067A6-212B-4D32-B915-76EFB47AEDA7",
+			"machineID": "A1A4A5A7-B8E6-4182-AEC8-E73F0CBA51C1",
+			"title": "緊急点検",
+			"inspector": "点検者1",
+			"status": "完了",
+			"okCount": 0,
+			"ngCount": 0,
+			"itemCount": 0,
+			"createdAt": "2024-03-22 13:57:44",
+			"modifiedAt": "2024-03-22 13:57:53"
+		},
+		{
+			"id": "6F987DB0-44F7-4829-BC7C-8284D55406AB",
+			"machineID": "503DD049-4F63-400F-BE06-A8B45807FB2D",
+			"title": "定期点検",
+			"inspector": "点検者1",
+			"status": "完了",
+			"okCount": 0,
+			"ngCount": 0,
+			"itemCount": 0,
+			"createdAt": "2024-03-22 13:59:42",
+			"modifiedAt": "2024-03-22 13:59:50"
+		},
+		{
+			"id": "CE1CAA29-FC7D-4249-8F7C-2DBB183B1517",
+			"machineID": "503DD049-4F63-400F-BE06-A8B45807FB2D",
+			"title": "月次点検",
+			"inspector": "点検者1",
+			"status": "完了",
+			"okCount": 0,
+			"ngCount": 0,
+			"itemCount": 0,
+			"createdAt": "2024-03-22 14:00:24",
+			"modifiedAt": "2024-03-22 14:00:30"
+		},
+		{
+			"id": "103EB530-9B9B-4A4A-9752-05668DA2EA76",
+			"machineID": "503DD049-4F63-400F-BE06-A8B45807FB2D",
+			"title": "定期点検",
+			"inspector": "点検者1",
+			"status": "完了",
+			"okCount": 0,
+			"ngCount": 0,
+			"itemCount": 0,
+			"createdAt": "2024-03-22 14:00:39",
+			"modifiedAt": "2024-03-22 14:00:45"
+		},
+		{
+			"id": "3246B90C-CCFB-4556-834C-024750F62D80",
+			"machineID": "5F47D4FC-CE29-4D8D-BB26-C3F5EF3F7CF2",
+			"title": "テスト点検",
+			"inspector": "点検者1",
+			"status": "完了",
+			"okCount": 0,
+			"ngCount": 0,
+			"itemCount": 0,
+			"createdAt": "2024-03-22 14:07:35",
+			"modifiedAt": "2024-03-22 14:07:55"
+		},
+		{
+			"id": "6BFD981B-E61F-4BF1-AD88-B79954C86A15",
+			"machineID": "5F47D4FC-CE29-4D8D-BB26-C3F5EF3F7CF2",
+			"title": "定期点検",
+			"inspector": "点検者1",
+			"status": "完了",
+			"okCount": 0,
+			"ngCount": 0,
+			"itemCount": 0,
+			"createdAt": "2024-03-22 14:08:02",
+			"modifiedAt": "2024-03-22 14:08:09"
+		},
+		{
+			"id": "7F1BD7BD-64BB-4E61-AD73-68F66FF7B572",
+			"machineID": "36962783-747E-4A73-93FC-2E6D86E6B57F",
+			"title": "定期点検",
+			"inspector": "点検者1",
+			"status": "完了",
+			"okCount": 0,
+			"ngCount": 0,
+			"itemCount": 0,
+			"createdAt": "2024-03-22 14:08:17",
+			"modifiedAt": "2024-03-22 14:08:22"
+		}
+	],
+	"inspectionResults": [
+		{
+			"id": "1968E570-9F45-4752-8602-A5DBC4ECB3AF",
+			"inspectionID": "E8049A80-3D21-4617-8288-4E7B9478E821",
+			"itemID": "E34F22A2-EDCD-431C-965A-2ADD7333564D",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 13:56:35",
+			"modifiedAt": "2024-03-22 13:56:38"
+		},
+		{
+			"id": "5A88019B-0753-4F9B-9484-4614E37D0A75",
+			"inspectionID": "E8049A80-3D21-4617-8288-4E7B9478E821",
+			"itemID": "49C71AFE-57D3-4257-999B-EC40C88539CD",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 13:56:35",
+			"modifiedAt": "2024-03-22 13:56:39"
+		},
+		{
+			"id": "437DA180-7161-4743-928D-1CC012AF13A2",
+			"inspectionID": "E8049A80-3D21-4617-8288-4E7B9478E821",
+			"itemID": "AD312ED9-87F6-4001-B635-4FFE782CCEB2",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 13:56:35",
+			"modifiedAt": "2024-03-22 13:56:39"
+		},
+		{
+			"id": "231950FD-0910-4C20-AF10-058DE2941FF6",
+			"inspectionID": "E8049A80-3D21-4617-8288-4E7B9478E821",
+			"itemID": "FB4EC8AE-0F90-4FB2-BE3B-5E41E08E4D09",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 13:56:35",
+			"modifiedAt": "2024-03-22 13:56:40"
+		},
+		{
+			"id": "E242E743-B3D6-4F18-BEBF-F2B4B96913CF",
+			"inspectionID": "E8049A80-3D21-4617-8288-4E7B9478E821",
+			"itemID": "A8E54BBB-EE5B-4B03-9282-A00C2DDE22C3",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 13:56:35",
+			"modifiedAt": "2024-03-22 13:56:40"
+		},
+		{
+			"id": "27C5DE7F-0FA0-4CEC-BAAE-D8E6190234BC",
+			"inspectionID": "24753FBC-15F0-4F73-9A0A-6AFA04071A71",
+			"itemID": "E34F22A2-EDCD-431C-965A-2ADD7333564D",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 13:57:10",
+			"modifiedAt": "2024-03-22 13:57:11"
+		},
+		{
+			"id": "EEDA31A6-A980-48C2-AB26-8505837F5E23",
+			"inspectionID": "24753FBC-15F0-4F73-9A0A-6AFA04071A71",
+			"itemID": "49C71AFE-57D3-4257-999B-EC40C88539CD",
+			"itemName": "",
+			"result": "NG",
+			"memo": "数値計測が不能",
+			"createdAt": "2024-03-22 13:57:10",
+			"modifiedAt": "2024-03-22 13:57:25"
+		},
+		{
+			"id": "366C2BB2-7B66-418C-B287-ACF5D80DB3D1",
+			"inspectionID": "24753FBC-15F0-4F73-9A0A-6AFA04071A71",
+			"itemID": "AD312ED9-87F6-4001-B635-4FFE782CCEB2",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 13:57:10",
+			"modifiedAt": "2024-03-22 13:57:26"
+		},
+		{
+			"id": "4F1FD5F7-02E5-47A0-9E3E-3C37479B24B9",
+			"inspectionID": "24753FBC-15F0-4F73-9A0A-6AFA04071A71",
+			"itemID": "FB4EC8AE-0F90-4FB2-BE3B-5E41E08E4D09",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 13:57:10",
+			"modifiedAt": "2024-03-22 13:57:26"
+		},
+		{
+			"id": "C614C897-A7F7-4C0C-8285-B3ACA2A30F4E",
+			"inspectionID": "24753FBC-15F0-4F73-9A0A-6AFA04071A71",
+			"itemID": "A8E54BBB-EE5B-4B03-9282-A00C2DDE22C3",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 13:57:10",
+			"modifiedAt": "2024-03-22 13:57:27"
+		},
+		{
+			"id": "EBEF6D10-C0B4-4710-8D92-1063D0C23EF4",
+			"inspectionID": "126067A6-212B-4D32-B915-76EFB47AEDA7",
+			"itemID": "E34F22A2-EDCD-431C-965A-2ADD7333564D",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 13:57:44",
+			"modifiedAt": "2024-03-22 13:57:46"
+		},
+		{
+			"id": "C0E45CF7-6394-4C1E-96CC-F4919C1E21A5",
+			"inspectionID": "126067A6-212B-4D32-B915-76EFB47AEDA7",
+			"itemID": "49C71AFE-57D3-4257-999B-EC40C88539CD",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 13:57:44",
+			"modifiedAt": "2024-03-22 13:57:47"
+		},
+		{
+			"id": "B88E593D-1DE2-4204-AAEC-5AE945EEFC55",
+			"inspectionID": "126067A6-212B-4D32-B915-76EFB47AEDA7",
+			"itemID": "AD312ED9-87F6-4001-B635-4FFE782CCEB2",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 13:57:44",
+			"modifiedAt": "2024-03-22 13:57:47"
+		},
+		{
+			"id": "BFE0572E-1970-426D-A1A2-B13FBC5AA1E3",
+			"inspectionID": "126067A6-212B-4D32-B915-76EFB47AEDA7",
+			"itemID": "FB4EC8AE-0F90-4FB2-BE3B-5E41E08E4D09",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 13:57:45",
+			"modifiedAt": "2024-03-22 13:57:48"
+		},
+		{
+			"id": "99936858-D9BC-4E5A-A42A-77ACACAC6B48",
+			"inspectionID": "126067A6-212B-4D32-B915-76EFB47AEDA7",
+			"itemID": "A8E54BBB-EE5B-4B03-9282-A00C2DDE22C3",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 13:57:45",
+			"modifiedAt": "2024-03-22 13:57:50"
+		},
+		{
+			"id": "32E8DF81-83AC-4026-9AFB-2F06EEF2CB32",
+			"inspectionID": "6F987DB0-44F7-4829-BC7C-8284D55406AB",
+			"itemID": "EC97A21F-70FE-42C9-BBD7-052A87E35539",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 13:59:42",
+			"modifiedAt": "2024-03-22 13:59:44"
+		},
+		{
+			"id": "FEE6D329-EA27-4505-8437-EDAE3ABA3297",
+			"inspectionID": "6F987DB0-44F7-4829-BC7C-8284D55406AB",
+			"itemID": "1E4440FD-6AE0-4D85-83B1-783C773A1E1E",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 13:59:42",
+			"modifiedAt": "2024-03-22 13:59:44"
+		},
+		{
+			"id": "ABDCE8E8-AC2F-42D6-84E5-CA1FF65B2005",
+			"inspectionID": "6F987DB0-44F7-4829-BC7C-8284D55406AB",
+			"itemID": "6B1A050E-E45B-4FC0-B347-BA03704B32FF",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 13:59:42",
+			"modifiedAt": "2024-03-22 13:59:45"
+		},
+		{
+			"id": "A5131C4B-A3B2-44B0-A7BC-F1E06D07B5D0",
+			"inspectionID": "6F987DB0-44F7-4829-BC7C-8284D55406AB",
+			"itemID": "786C947D-FB0F-46EA-BB3F-FBDE97F50473",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 13:59:42",
+			"modifiedAt": "2024-03-22 13:59:47"
+		},
+		{
+			"id": "63B853FE-393D-4798-A40C-E362B8868A93",
+			"inspectionID": "6F987DB0-44F7-4829-BC7C-8284D55406AB",
+			"itemID": "06C9FE2A-C82A-4C1C-A0CB-6A1367D235CF",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 13:59:42",
+			"modifiedAt": "2024-03-22 13:59:47"
+		},
+		{
+			"id": "470D82F2-976C-43D6-A1D2-23F8C0C553EF",
+			"inspectionID": "CE1CAA29-FC7D-4249-8F7C-2DBB183B1517",
+			"itemID": "EC97A21F-70FE-42C9-BBD7-052A87E35539",
+			"itemName": "",
+			"result": "NG",
+			"memo": "",
+			"createdAt": "2024-03-22 14:00:24",
+			"modifiedAt": "2024-03-22 14:00:25"
+		},
+		{
+			"id": "E9D2554A-AFEB-46C2-B5FB-886BC75386AD",
+			"inspectionID": "CE1CAA29-FC7D-4249-8F7C-2DBB183B1517",
+			"itemID": "1E4440FD-6AE0-4D85-83B1-783C773A1E1E",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 14:00:24",
+			"modifiedAt": "2024-03-22 14:00:26"
+		},
+		{
+			"id": "88108D55-DB52-4E91-A459-DF069FDDBA33",
+			"inspectionID": "CE1CAA29-FC7D-4249-8F7C-2DBB183B1517",
+			"itemID": "6B1A050E-E45B-4FC0-B347-BA03704B32FF",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 14:00:24",
+			"modifiedAt": "2024-03-22 14:00:27"
+		},
+		{
+			"id": "BBEDDD77-1B3F-4EAF-AE50-737288EE31DC",
+			"inspectionID": "CE1CAA29-FC7D-4249-8F7C-2DBB183B1517",
+			"itemID": "786C947D-FB0F-46EA-BB3F-FBDE97F50473",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 14:00:24",
+			"modifiedAt": "2024-03-22 14:00:27"
+		},
+		{
+			"id": "9063AC88-232E-43FE-BE31-4FA5348C1F47",
+			"inspectionID": "CE1CAA29-FC7D-4249-8F7C-2DBB183B1517",
+			"itemID": "06C9FE2A-C82A-4C1C-A0CB-6A1367D235CF",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 14:00:24",
+			"modifiedAt": "2024-03-22 14:00:28"
+		},
+		{
+			"id": "63E62F90-CBCD-4A2E-A002-5B5624970CB8",
+			"inspectionID": "103EB530-9B9B-4A4A-9752-05668DA2EA76",
+			"itemID": "EC97A21F-70FE-42C9-BBD7-052A87E35539",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 14:00:39",
+			"modifiedAt": "2024-03-22 14:00:40"
+		},
+		{
+			"id": "FC19817B-6CAD-4E15-A4C6-B71AC973B353",
+			"inspectionID": "103EB530-9B9B-4A4A-9752-05668DA2EA76",
+			"itemID": "1E4440FD-6AE0-4D85-83B1-783C773A1E1E",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 14:00:39",
+			"modifiedAt": "2024-03-22 14:00:41"
+		},
+		{
+			"id": "9E7DFDD1-6AF7-4DF2-B4AA-F40D0AD88286",
+			"inspectionID": "103EB530-9B9B-4A4A-9752-05668DA2EA76",
+			"itemID": "6B1A050E-E45B-4FC0-B347-BA03704B32FF",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 14:00:39",
+			"modifiedAt": "2024-03-22 14:00:41"
+		},
+		{
+			"id": "8DD37A0F-FB2D-44C7-B15A-838A2714BF75",
+			"inspectionID": "103EB530-9B9B-4A4A-9752-05668DA2EA76",
+			"itemID": "786C947D-FB0F-46EA-BB3F-FBDE97F50473",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 14:00:39",
+			"modifiedAt": "2024-03-22 14:00:42"
+		},
+		{
+			"id": "80976A7F-8D33-4737-AF95-0C2CF3E1969F",
+			"inspectionID": "103EB530-9B9B-4A4A-9752-05668DA2EA76",
+			"itemID": "06C9FE2A-C82A-4C1C-A0CB-6A1367D235CF",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 14:00:39",
+			"modifiedAt": "2024-03-22 14:00:42"
+		},
+		{
+			"id": "A96A5370-2475-487F-B2FB-E859A8AC347E",
+			"inspectionID": "3246B90C-CCFB-4556-834C-024750F62D80",
+			"itemID": "D8F90DBD-D116-43D3-82C7-9AF4EFF92D62",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 14:07:35",
+			"modifiedAt": "2024-03-22 14:07:40"
+		},
+		{
+			"id": "B3FD27C2-84DE-402A-9D55-FA38834A09F7",
+			"inspectionID": "3246B90C-CCFB-4556-834C-024750F62D80",
+			"itemID": "8B3209AE-EE23-460E-90CE-5BB86E6C6918",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 14:07:35",
+			"modifiedAt": "2024-03-22 14:07:40"
+		},
+		{
+			"id": "8F55BE6B-9904-411B-9667-000FBC685383",
+			"inspectionID": "3246B90C-CCFB-4556-834C-024750F62D80",
+			"itemID": "67189643-2B62-4EE4-B776-ADF6BFF47397",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 14:07:35",
+			"modifiedAt": "2024-03-22 14:07:41"
+		},
+		{
+			"id": "2118F9A6-6294-4670-A5B5-DB61BDE8CD17",
+			"inspectionID": "3246B90C-CCFB-4556-834C-024750F62D80",
+			"itemID": "156A4A7B-E718-4BFC-8B2A-F012F4443797",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 14:07:35",
+			"modifiedAt": "2024-03-22 14:07:41"
+		},
+		{
+			"id": "31D704E9-27E5-4681-BDCD-28E66633F5C7",
+			"inspectionID": "3246B90C-CCFB-4556-834C-024750F62D80",
+			"itemID": "0F377416-2C1B-4AF9-8CE1-60E591D28DD3",
+			"itemName": "",
+			"result": "NG",
+			"memo": "数値異常があった。",
+			"createdAt": "2024-03-22 14:07:35",
+			"modifiedAt": "2024-03-22 14:07:55"
+		},
+		{
+			"id": "75ADCD7D-AEDF-40FF-AD65-4FFEB97386E5",
+			"inspectionID": "6BFD981B-E61F-4BF1-AD88-B79954C86A15",
+			"itemID": "D8F90DBD-D116-43D3-82C7-9AF4EFF92D62",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 14:08:02",
+			"modifiedAt": "2024-03-22 14:08:03"
+		},
+		{
+			"id": "0AB7DF73-DA40-4C2B-86E6-1F0C67243A46",
+			"inspectionID": "6BFD981B-E61F-4BF1-AD88-B79954C86A15",
+			"itemID": "8B3209AE-EE23-460E-90CE-5BB86E6C6918",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 14:08:02",
+			"modifiedAt": "2024-03-22 14:08:04"
+		},
+		{
+			"id": "E215DDB8-66D7-43FF-AE99-21E3CBD75D11",
+			"inspectionID": "6BFD981B-E61F-4BF1-AD88-B79954C86A15",
+			"itemID": "67189643-2B62-4EE4-B776-ADF6BFF47397",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 14:08:02",
+			"modifiedAt": "2024-03-22 14:08:05"
+		},
+		{
+			"id": "7BBD7912-F8EB-404D-828D-258F27013D4B",
+			"inspectionID": "6BFD981B-E61F-4BF1-AD88-B79954C86A15",
+			"itemID": "156A4A7B-E718-4BFC-8B2A-F012F4443797",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 14:08:02",
+			"modifiedAt": "2024-03-22 14:08:05"
+		},
+		{
+			"id": "04A68D0E-9074-40DC-969F-23FD4F36580E",
+			"inspectionID": "6BFD981B-E61F-4BF1-AD88-B79954C86A15",
+			"itemID": "0F377416-2C1B-4AF9-8CE1-60E591D28DD3",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 14:08:02",
+			"modifiedAt": "2024-03-22 14:08:06"
+		},
+		{
+			"id": "D1051FB9-C1F1-498A-BCCA-3C48A4649FAC",
+			"inspectionID": "7F1BD7BD-64BB-4E61-AD73-68F66FF7B572",
+			"itemID": "16AA8F21-9572-4B50-8304-57632B490CDA",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 14:08:17",
+			"modifiedAt": "2024-03-22 14:08:18"
+		},
+		{
+			"id": "BB50B392-3AFD-4C78-A4FD-92E6E5157B11",
+			"inspectionID": "7F1BD7BD-64BB-4E61-AD73-68F66FF7B572",
+			"itemID": "85190356-29E3-4B76-A5D2-A947409A59E4",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 14:08:17",
+			"modifiedAt": "2024-03-22 14:08:19"
+		},
+		{
+			"id": "429DDE51-3FB4-40D2-A82F-EC74D0BEF9D5",
+			"inspectionID": "7F1BD7BD-64BB-4E61-AD73-68F66FF7B572",
+			"itemID": "0D68DD33-C714-47EE-86FD-3C9B7C19B0BB",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 14:08:17",
+			"modifiedAt": "2024-03-22 14:08:20"
+		},
+		{
+			"id": "C355480C-C3F1-49A4-830C-C9CCC2B3C8F4",
+			"inspectionID": "7F1BD7BD-64BB-4E61-AD73-68F66FF7B572",
+			"itemID": "C79B7ADA-143B-442C-92B7-D9A64F61CF6E",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 14:08:17",
+			"modifiedAt": "2024-03-22 14:08:20"
+		},
+		{
+			"id": "6A1F41B8-6BE8-4BE3-AFFD-46E0499D5494",
+			"inspectionID": "7F1BD7BD-64BB-4E61-AD73-68F66FF7B572",
+			"itemID": "460D0237-E5FA-486D-8892-5389EDEBC65A",
+			"itemName": "",
+			"result": "OK",
+			"memo": "",
+			"createdAt": "2024-03-22 14:08:17",
+			"modifiedAt": "2024-03-22 14:08:21"
+		}
+	],
+	"appSettings": [
+		{
+			"id": "E8851A24-C38A-443E-8F4A-08040906F917",
+			"companyName": "株式会社データファーム",
+			"createdAt": "2023-08-27 10:42:32",
+			"modifiedAt": "2024-02-16 19:43:28"
+		}
+	]
+}
