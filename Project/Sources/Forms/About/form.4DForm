@@ -32,7 +32,7 @@
 				},
 				"versionText": {
 					"type": "text",
-					"text": "Version 5.0 (4D port) — original: Claris sample app 0141 (FileMaker)",
+					"text": "Version 5.0（4D移植版）— 原作：株式会社データファーム FileMaker版（Clarisサンプルアプリ0141）",
 					"left": 0,
 					"top": 110,
 					"width": 480,

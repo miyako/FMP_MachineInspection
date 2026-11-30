@@ -2,8 +2,11 @@
 
 A 4D (21.2 LTS) port of the Claris FileMaker sample app
 [機械点検システム](https://content.claris.com/jpapps/0141) (Machine Inspection
-System), rebuilt ORDA-first: no classic data access, entity-selection list
-boxes, one shared UI process with non-blocking windows.
+System) by 株式会社データファーム — an independent reimplementation, not
+affiliated with or endorsed by the original author. The About window's 提供
+field is the deploying organization's branding slot (user-configurable in the
+original) and ships blank. Rebuilt ORDA-first: no classic data access,
+entity-selection list boxes, one shared UI process with non-blocking windows.
 
 ## Run
 
