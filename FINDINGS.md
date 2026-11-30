@@ -66,6 +66,20 @@ PK does **not** auto-fill a UUID at runtime — set ids explicitly.
   it silently evaluates (headless probe: follows the auto-answered OK value)
   — and 4dlsp check-syntax does not flag it either. A void command in
   expression position passes every gate.
+- Destructive confirms: the OK button always carries the default-button
+  property, but its **position is platform dependent** (opposite on Windows) —
+  never rely on position. The optional parameters only customize button
+  **text**, which is the tool that matters: put the safe action on the
+  OK/default button and the destructive action on the cancel button, then
+  branch on the cancel choice:
+  ```4d
+  CONFIRM("点検を破棄しますか？"; "キャンセル"; "破棄")
+  If (OK=0)
+  	// 破棄 clicked — the destructive action
+  	CANCEL
+  End if
+  ```
+  (Enter/Return always triggers the safe キャンセル, regardless of platform.)
 - `OBJECT SET DISABLED` → syntax error; use `OBJECT SET ENABLED(*; obj; False)`.
 
 ### 2.5 Selection/entity typing

@@ -1,10 +1,12 @@
 // 削除 — delete the machine (and its items, inspections, results)
+// safe action on the OK/default button, destructive action on the cancel
+// button (button position is platform dependent; the text carries the meaning)
 
 var $item : cs.InspectionItemsEntity
 var $inspection : cs.InspectionsEntity
 
-CONFIRM("この機械と関連する点検項目・点検履歴をすべて削除しますか？"; "削除"; "キャンセル")
-If (OK=1)
+CONFIRM("この機械と関連する点検項目・点検履歴をすべて削除しますか？"; "キャンセル"; "削除")
+If (OK=0)
 	// children first: FKs are reject / delete
 	For each ($item; Form.machine.inspectionItems)
 		$item.results.all().drop().save()
