@@ -24,13 +24,14 @@ autotools build; statically links yajl/sqlite3/iconv — exactly as
 `4dtools/SKILL.md` describes the pinned vendor build). There is no Cargo
 crate; following the instruction fails immediately.
 
-Suggested fix:
+Suggested fix (per upstream README, C/autotools — there is no Cargo crate):
 
 ```sh
 git submodule update --init vendor/fmptools   # in the skills checkout
 cd vendor/fmptools
-./autogen.sh && ./configure && make           # or ./configure && make
-DEST_DIR=tools/4dfmp12                        # copy fmp2json + fmp2sqlite
+autoreconf -i -f      # when building from git source
+./configure && make   # fmp2json needs yajl, fmp2sqlite needs sqlite
+# copy fmp2json + fmp2sqlite into DEST_DIR=tools/4dfmp12
 ```
 
 (Align the wording with 4dtools' own description of the same build.)
@@ -81,3 +82,29 @@ OK system variable), although CONFIRM is a procedure that returns nothing —
 the documented pattern is `CONFIRM(...)` then `If (OK=1)`. A return-value
 check for known-void commands in expression position would catch a whole
 class of silent bugs (`If (ALERT(...))` would presumably behave the same).
+
+### 3.6 4dlang: destructive-confirm recipe (CONFIRM + OK)
+CONFIRM is a procedure that sets the OK system variable — it cannot be used
+as an `If` condition. Its optional parameters customize button **text** only;
+the OK button always carries the default-button property but its **position
+is platform dependent** (opposite on Windows). For destructive actions, put
+the safe action on the OK/default button and the destructive action on the
+cancel button, then branch on the cancel choice — Enter then always lands on
+the safe action on every platform:
+
+```4d
+CONFIRM("点検を破棄しますか？"; "キャンセル"; "破棄")
+If (OK=0)
+	CANCEL
+End if
+```
+
+### 3.7 4dfmp12 / demo-shareable-repo: don't publish the surveyed .fmp12
+The skills route agents through fmptools surveys of third-party FileMaker
+sources, but neither `4dfmp12` nor `demo-shareable-repo` says what to do
+with the source file afterwards. A port that ships the original .fmp12 in
+its published repository redistributes the upstream author's work (in this
+case 株式会社データファーム's, via a Claris sample app). Suggested note:
+survey the file locally, keep it out of version control (`Source/` in
+.gitignore), and attribute the original author in the README/About without
+implying endorsement.
