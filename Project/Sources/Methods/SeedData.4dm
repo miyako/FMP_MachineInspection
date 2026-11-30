@@ -16,12 +16,12 @@ If (ds.Machines.all().length>0)
 End if 
 
 $file:=File("/RESOURCES/sampleData.json")
-If (Null($file) || Not($file.exists))
+If (Not($file.exists))
 	If (Not($silent))
 		ALERT("sampleData.json が見つかりません。")
-	End if 
-	return 
-End if 
+	End if
+	return
+End if
 
 $data:=JSON Parse($file.getText())
 

@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE base SYSTEM "http://www.4d.com/dtd/2007/base.dtd" >
-<base name="FMP_MachineInspection" uuid="B0000000000000000000000000000000" collation_locale="ja-jp">
+<base name="FMP_MachineInspection" uuid="B0000000000000000000000000000000" collation_locale="ja">
 	<schema name="DEFAULT_SCHEMA"/>
-
 	<table name="Machines" uuid="A0010000000000000000000000000000" id="1">
 		<field name="id" uuid="F0010001000000000000000000000000" type="10" limiting_length="255" unique="true" autogenerate="true" not_null="true" id="1"/>
 		<field name="name" uuid="F0010002000000000000000000000000" type="14" id="2">
@@ -45,14 +44,13 @@
 				<comment format="text">作成情報タイムスタンプ (ISO 8601 text)</comment>
 			</field_extra>
 		</field>
-		<field name="modifiedAt" uuid="F001000a000000000000000000000000" type="14" id="10">
+		<field name="modifiedAt" uuid="F001000A000000000000000000000000" type="14" id="10">
 			<field_extra>
 				<comment format="text">修正情報タイムスタンプ (ISO 8601 text)</comment>
 			</field_extra>
 		</field>
 		<primary_key field_name="id" field_uuid="F0010001000000000000000000000000"/>
 	</table>
-
 	<table name="InspectionItems" uuid="A0020000000000000000000000000000" id="2">
 		<field name="id" uuid="F0020001000000000000000000000000" type="10" limiting_length="255" unique="true" autogenerate="true" not_null="true" id="1"/>
 		<field name="machineID" uuid="F0020002000000000000000000000000" type="10" limiting_length="255" id="2">
@@ -97,7 +95,6 @@
 		</field>
 		<primary_key field_name="id" field_uuid="F0020001000000000000000000000000"/>
 	</table>
-
 	<table name="AnswerChoices" uuid="A0030000000000000000000000000000" id="3">
 		<field name="id" uuid="F0030001000000000000000000000000" type="10" limiting_length="255" unique="true" autogenerate="true" not_null="true" id="1"/>
 		<field name="label" uuid="F0030002000000000000000000000000" type="10" limiting_length="255" id="2">
@@ -112,7 +109,6 @@
 		</field>
 		<primary_key field_name="id" field_uuid="F0030001000000000000000000000000"/>
 	</table>
-
 	<table name="Inspections" uuid="A0040000000000000000000000000000" id="4">
 		<field name="id" uuid="F0040001000000000000000000000000" type="10" limiting_length="255" unique="true" autogenerate="true" not_null="true" id="1"/>
 		<field name="machineID" uuid="F0040002000000000000000000000000" type="10" limiting_length="255" id="2">
@@ -155,14 +151,13 @@
 				<comment format="text">作成情報タイムスタンプ (ISO 8601 text)</comment>
 			</field_extra>
 		</field>
-		<field name="modifiedAt" uuid="F004000a000000000000000000000000" type="14" id="10">
+		<field name="modifiedAt" uuid="F004000A000000000000000000000000" type="14" id="10">
 			<field_extra>
 				<comment format="text">修正情報タイムスタンプ (ISO 8601 text)</comment>
 			</field_extra>
 		</field>
 		<primary_key field_name="id" field_uuid="F0040001000000000000000000000000"/>
 	</table>
-
 	<table name="InspectionResults" uuid="A0050000000000000000000000000000" id="5">
 		<field name="id" uuid="F0050001000000000000000000000000" type="10" limiting_length="255" unique="true" autogenerate="true" not_null="true" id="1"/>
 		<field name="inspectionID" uuid="F0050002000000000000000000000000" type="10" limiting_length="255" id="2">
@@ -207,7 +202,6 @@
 		</field>
 		<primary_key field_name="id" field_uuid="F0050001000000000000000000000000"/>
 	</table>
-
 	<table name="AppSettings" uuid="A0060000000000000000000000000000" id="6">
 		<field name="id" uuid="F0060001000000000000000000000000" type="10" limiting_length="255" unique="true" autogenerate="true" not_null="true" id="1"/>
 		<field name="companyName" uuid="F0060002000000000000000000000000" type="14" id="2">
@@ -222,8 +216,7 @@
 		</field>
 		<primary_key field_name="id" field_uuid="F0060001000000000000000000000000"/>
 	</table>
-
-	<relation name_Nto1="machine" name_1toN="inspectionItems" uuid="D0010000000000000000000000000000" state="1">
+	<relation uuid="D0010000000000000000000000000000" name_Nto1="machine" name_1toN="inspectionItems" state="1">
 		<related_field kind="source">
 			<field_ref uuid="F0020002000000000000000000000000" name="machineID">
 				<table_ref uuid="A0020000000000000000000000000000" name="InspectionItems"/>
@@ -235,8 +228,7 @@
 			</field_ref>
 		</related_field>
 	</relation>
-
-	<relation name_Nto1="machine" name_1toN="inspections" uuid="D0020000000000000000000000000000" state="1">
+	<relation uuid="D0020000000000000000000000000000" name_Nto1="machine" name_1toN="inspections" state="1">
 		<related_field kind="source">
 			<field_ref uuid="F0040002000000000000000000000000" name="machineID">
 				<table_ref uuid="A0040000000000000000000000000000" name="Inspections"/>
@@ -248,8 +240,7 @@
 			</field_ref>
 		</related_field>
 	</relation>
-
-	<relation name_Nto1="inspection" name_1toN="results" uuid="D0030000000000000000000000000000" state="1">
+	<relation uuid="D0030000000000000000000000000000" name_Nto1="inspection" name_1toN="results" state="1">
 		<related_field kind="source">
 			<field_ref uuid="F0050002000000000000000000000000" name="inspectionID">
 				<table_ref uuid="A0050000000000000000000000000000" name="InspectionResults"/>
@@ -261,8 +252,7 @@
 			</field_ref>
 		</related_field>
 	</relation>
-
-	<relation name_Nto1="item" name_1toN="results" uuid="D0040000000000000000000000000000" state="1">
+	<relation uuid="D0040000000000000000000000000000" name_Nto1="item" name_1toN="results" state="1">
 		<related_field kind="source">
 			<field_ref uuid="F0050003000000000000000000000000" name="itemID">
 				<table_ref uuid="A0050000000000000000000000000000" name="InspectionResults"/>
@@ -274,7 +264,6 @@
 			</field_ref>
 		</related_field>
 	</relation>
-
 	<index kind="regular" unique_keys="true" uuid="C0010001000000000000000000000000" type="7">
 		<field_ref uuid="F0010001000000000000000000000000" name="id">
 			<table_ref uuid="A0010000000000000000000000000000" name="Machines"/>
@@ -285,12 +274,12 @@
 			<table_ref uuid="A0020000000000000000000000000000" name="InspectionItems"/>
 		</field_ref>
 	</index>
-	<index kind="regular" unique_keys="false" uuid="C0020002000000000000000000000000" type="3">
+	<index kind="regular" uuid="C0020002000000000000000000000000" type="3">
 		<field_ref uuid="F0020002000000000000000000000000" name="machineID">
 			<table_ref uuid="A0020000000000000000000000000000" name="InspectionItems"/>
 		</field_ref>
 	</index>
-	<index kind="regular" unique_keys="false" name="machineID_sortOrder" uuid="C0020003000000000000000000000000" type="1">
+	<index kind="regular" name="machineID_sortOrder" uuid="C0020003000000000000000000000000" type="1">
 		<field_ref uuid="F0020002000000000000000000000000" name="machineID">
 			<table_ref uuid="A0020000000000000000000000000000" name="InspectionItems"/>
 		</field_ref>
@@ -308,7 +297,7 @@
 			<table_ref uuid="A0040000000000000000000000000000" name="Inspections"/>
 		</field_ref>
 	</index>
-	<index kind="regular" unique_keys="false" uuid="C0040002000000000000000000000000" type="3">
+	<index kind="regular" uuid="C0040002000000000000000000000000" type="3">
 		<field_ref uuid="F0040002000000000000000000000000" name="machineID">
 			<table_ref uuid="A0040000000000000000000000000000" name="Inspections"/>
 		</field_ref>
@@ -318,12 +307,12 @@
 			<table_ref uuid="A0050000000000000000000000000000" name="InspectionResults"/>
 		</field_ref>
 	</index>
-	<index kind="regular" unique_keys="false" uuid="C0050002000000000000000000000000" type="3">
+	<index kind="regular" uuid="C0050002000000000000000000000000" type="3">
 		<field_ref uuid="F0050002000000000000000000000000" name="inspectionID">
 			<table_ref uuid="A0050000000000000000000000000000" name="InspectionResults"/>
 		</field_ref>
 	</index>
-	<index kind="regular" unique_keys="false" uuid="C0050003000000000000000000000000" type="3">
+	<index kind="regular" uuid="C0050003000000000000000000000000" type="3">
 		<field_ref uuid="F0050003000000000000000000000000" name="itemID">
 			<table_ref uuid="A0050000000000000000000000000000" name="InspectionResults"/>
 		</field_ref>
@@ -333,7 +322,6 @@
 			<table_ref uuid="A0060000000000000000000000000000" name="AppSettings"/>
 		</field_ref>
 	</index>
-
 	<base_extra>
 		<journal_file journal_file_enabled="true"/>
 	</base_extra>

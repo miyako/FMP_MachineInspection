@@ -140,7 +140,9 @@
 								"text": "点検項目数"
 							}
 						}
-					]
+					],
+					"dataSource": "Form.machines",
+					"listboxType": "collection"
 				},
 				"btnAdd": {
 					"type": "button",

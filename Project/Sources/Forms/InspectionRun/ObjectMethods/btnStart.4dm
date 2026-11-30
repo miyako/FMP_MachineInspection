@@ -16,6 +16,7 @@ $machine:=ds.Machines.query("name = :1"; Form.machineDrop.values[Form.machineDro
 Form.results:=ds.InspectionResults.newSelection()
 For each ($item; $machine.inspectionItems.orderBy("sortOrder asc"))
 	$result:=ds.InspectionResults.new()
+	$result.id:=Generate UUID
 	$result.itemID:=$item.getKey()
 	$result.itemName:=$item.name
 	$result.result:=""
@@ -37,6 +38,10 @@ OBJECT SET VISIBLE(*; "lblMemo"; True)
 OBJECT SET VISIBLE(*; "inpMemo"; True)
 OBJECT SET VISIBLE(*; "lblPhoto"; True)
 OBJECT SET VISIBLE(*; "inpPhoto"; True)
+OBJECT SET VISIBLE(*; "btnPrev"; True)
+OBJECT SET VISIBLE(*; "btnNext"; True)
+OBJECT SET VISIBLE(*; "btnFinish"; True)
+OBJECT SET VISIBLE(*; "btnCancel"; True)
 OBJECT SET ENABLED(*; "machineDrop"; False)
 OBJECT SET ENABLED(*; "btnStart"; False)
 InspectionRun_show()

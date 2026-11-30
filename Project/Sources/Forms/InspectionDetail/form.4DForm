@@ -11,12 +11,16 @@
 	"windowMaxHeight": 32767,
 	"rightMargin": 20,
 	"bottomMargin": 20,
-	"events": ["onLoad"],
+	"events": [
+		"onLoad"
+	],
 	"windowTitle": "点検詳細",
 	"destination": "detailScreen",
 	"method": "method.4dm",
 	"pages": [
-		{ "objects": {} },
+		{
+			"objects": {}
+		},
 		{
 			"objects": {
 				"headerRect": {
@@ -220,7 +224,10 @@
 							"width": 200,
 							"minWidth": 120,
 							"truncateMode": "none",
-							"header": { "name": "hdrItemName", "text": "点検箇所名" }
+							"header": {
+								"name": "hdrItemName",
+								"text": "点検箇所名"
+							}
 						},
 						{
 							"name": "colResult",
@@ -229,7 +236,10 @@
 							"minWidth": 50,
 							"truncateMode": "none",
 							"horizontalAlignment": "center",
-							"header": { "name": "hdrResult", "text": "結果" }
+							"header": {
+								"name": "hdrResult",
+								"text": "結果"
+							}
 						},
 						{
 							"name": "colMemo",
@@ -237,7 +247,10 @@
 							"width": 260,
 							"minWidth": 120,
 							"truncateMode": "none",
-							"header": { "name": "hdrMemo", "text": "備考" }
+							"header": {
+								"name": "hdrMemo",
+								"text": "備考"
+							}
 						},
 						{
 							"name": "colPhoto",
@@ -245,9 +258,14 @@
 							"width": 80,
 							"minWidth": 60,
 							"truncateMode": "none",
-							"header": { "name": "hdrPhoto", "text": "写真" }
+							"header": {
+								"name": "hdrPhoto",
+								"text": "写真"
+							}
 						}
-					]
+					],
+					"dataSource": "Form.results",
+					"listboxType": "collection"
 				},
 				"btnClose": {
 					"type": "button",
@@ -256,7 +274,9 @@
 					"top": 520,
 					"width": 70,
 					"height": 32,
-					"events": ["onClick"],
+					"events": [
+						"onClick"
+					],
 					"action": "cancel"
 				}
 			}

@@ -11,12 +11,16 @@
 	"windowMaxHeight": 32767,
 	"rightMargin": 20,
 	"bottomMargin": 20,
-	"events": ["onLoad"],
+	"events": [
+		"onLoad"
+	],
 	"windowTitle": "機械詳細",
 	"destination": "detailScreen",
 	"method": "method.4dm",
 	"pages": [
-		{ "objects": {} },
+		{
+			"objects": {}
+		},
 		{
 			"objects": {
 				"headerRect": {
@@ -178,7 +182,9 @@
 					"height": 372,
 					"resizingMode": "legacy",
 					"currentItemSource": "Form.selectedItem",
-					"events": ["onDoubleClick"],
+					"events": [
+						"onDoubleClick"
+					],
 					"method": "ObjectMethods/itemsList.4dm",
 					"columns": [
 						{
@@ -187,9 +193,14 @@
 							"width": 200,
 							"minWidth": 120,
 							"truncateMode": "none",
-							"header": { "name": "hdrItemName", "text": "点検箇所名" }
+							"header": {
+								"name": "hdrItemName",
+								"text": "点検箇所名"
+							}
 						}
-					]
+					],
+					"dataSource": "Form.items",
+					"listboxType": "collection"
 				},
 				"btnAddItem": {
 					"type": "button",
@@ -198,7 +209,9 @@
 					"top": 468,
 					"width": 100,
 					"height": 28,
-					"events": ["onClick"],
+					"events": [
+						"onClick"
+					],
 					"method": "ObjectMethods/btnAddItem.4dm"
 				},
 				"btnSave": {
@@ -208,7 +221,9 @@
 					"top": 520,
 					"width": 90,
 					"height": 32,
-					"events": ["onClick"],
+					"events": [
+						"onClick"
+					],
 					"method": "ObjectMethods/btnSave.4dm"
 				},
 				"btnDelete": {
@@ -218,7 +233,9 @@
 					"top": 520,
 					"width": 90,
 					"height": 32,
-					"events": ["onClick"],
+					"events": [
+						"onClick"
+					],
 					"method": "ObjectMethods/btnDelete.4dm"
 				},
 				"btnRun": {
@@ -228,7 +245,9 @@
 					"top": 520,
 					"width": 100,
 					"height": 32,
-					"events": ["onClick"],
+					"events": [
+						"onClick"
+					],
 					"method": "ObjectMethods/btnRun.4dm"
 				},
 				"btnClose": {
@@ -238,7 +257,9 @@
 					"top": 520,
 					"width": 70,
 					"height": 32,
-					"events": ["onClick"],
+					"events": [
+						"onClick"
+					],
 					"action": "cancel"
 				}
 			}

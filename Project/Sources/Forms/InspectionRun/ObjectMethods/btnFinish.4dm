@@ -21,6 +21,7 @@ For each ($result; Form.results)
 End for each 
 $machine:=ds.Machines.query("name = :1"; Form.machineDrop.values[Form.machineDrop.index-1]).first()
 $inspection:=ds.Inspections.new()
+$inspection.id:=Generate UUID
 $inspection.machineID:=$machine.getKey()
 $inspection.title:=Form.title
 $inspection.inspector:=Form.inspector

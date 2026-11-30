@@ -10,17 +10,15 @@
 #DECLARE($formName : Text; $title : Text; $data : Object; $blocking : Boolean)
 
 var $i; $win : Integer
-var $left; $top; $right; $bottom : Integer
 
 ARRAY LONGINT($windows; 0)
 WINDOW LIST($windows)
 For ($i; 1; Size of array($windows))
 	$win:=$windows{$i}
 	If (Window process($win)=Current process) && (Get window title($win)=$title)
-		GET WINDOW RECT($left; $top; $right; $bottom; $win)
-		SET WINDOW RECT($left; $top; $right; $bottom; $win)
-		return 
-	End if 
+		BRING TO FRONT($win)
+		return
+	End if
 End for 
 
 $win:=Open form window($formName; Plain form window; Horizontally centered; Vertically centered)

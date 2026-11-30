@@ -4,6 +4,7 @@ var $item : cs.InspectionItemsEntity
 var $machine : cs.MachinesEntity
 
 $item:=ds.InspectionItems.new()
+$item.id:=Generate UUID
 If (Form.machineDrop.index>1)
 	$machine:=ds.Machines.query("name = :1"; Form.machineDrop.values[Form.machineDrop.index-1]).first()
 	$item.machineID:=$machine.getKey()

@@ -11,12 +11,16 @@
 	"windowMaxHeight": 32767,
 	"rightMargin": 20,
 	"bottomMargin": 20,
-	"events": ["onLoad"],
+	"events": [
+		"onLoad"
+	],
 	"windowTitle": "点検項目一覧",
 	"destination": "detailScreen",
 	"method": "method.4dm",
 	"pages": [
-		{ "objects": {} },
+		{
+			"objects": {}
+		},
 		{
 			"objects": {
 				"headerRect": {
@@ -47,7 +51,9 @@
 					"top": 14,
 					"width": 260,
 					"height": 26,
-					"events": ["onClick"],
+					"events": [
+						"onClick"
+					],
 					"method": "ObjectMethods/machineDrop.4dm"
 				},
 				"itemList": {
@@ -58,7 +64,9 @@
 					"height": 372,
 					"resizingMode": "legacy",
 					"currentItemSource": "Form.selectedItem",
-					"events": ["onDoubleClick"],
+					"events": [
+						"onDoubleClick"
+					],
 					"method": "ObjectMethods/itemList.4dm",
 					"columns": [
 						{
@@ -67,7 +75,10 @@
 							"width": 160,
 							"minWidth": 100,
 							"truncateMode": "none",
-							"header": { "name": "hdrMachine", "text": "機械名" }
+							"header": {
+								"name": "hdrMachine",
+								"text": "機械名"
+							}
 						},
 						{
 							"name": "colName",
@@ -75,7 +86,10 @@
 							"width": 180,
 							"minWidth": 120,
 							"truncateMode": "none",
-							"header": { "name": "hdrName", "text": "点検箇所名" }
+							"header": {
+								"name": "hdrName",
+								"text": "点検箇所名"
+							}
 						},
 						{
 							"name": "colDescription",
@@ -83,7 +97,10 @@
 							"width": 240,
 							"minWidth": 120,
 							"truncateMode": "none",
-							"header": { "name": "hdrDescription", "text": "説明" }
+							"header": {
+								"name": "hdrDescription",
+								"text": "説明"
+							}
 						},
 						{
 							"name": "colSortOrder",
@@ -92,9 +109,14 @@
 							"minWidth": 50,
 							"truncateMode": "none",
 							"horizontalAlignment": "center",
-							"header": { "name": "hdrSortOrder", "text": "並び順" }
+							"header": {
+								"name": "hdrSortOrder",
+								"text": "並び順"
+							}
 						}
-					]
+					],
+					"dataSource": "Form.items",
+					"listboxType": "collection"
 				},
 				"btnAdd": {
 					"type": "button",
@@ -103,7 +125,9 @@
 					"top": 460,
 					"width": 90,
 					"height": 32,
-					"events": ["onClick"],
+					"events": [
+						"onClick"
+					],
 					"method": "ObjectMethods/btnAdd.4dm"
 				},
 				"btnEdit": {
@@ -113,7 +137,9 @@
 					"top": 460,
 					"width": 90,
 					"height": 32,
-					"events": ["onClick"],
+					"events": [
+						"onClick"
+					],
 					"method": "ObjectMethods/btnEdit.4dm"
 				},
 				"btnDelete": {
@@ -123,7 +149,9 @@
 					"top": 460,
 					"width": 90,
 					"height": 32,
-					"events": ["onClick"],
+					"events": [
+						"onClick"
+					],
 					"method": "ObjectMethods/btnDelete.4dm"
 				},
 				"btnMenu": {
@@ -133,7 +161,9 @@
 					"top": 460,
 					"width": 80,
 					"height": 32,
-					"events": ["onClick"],
+					"events": [
+						"onClick"
+					],
 					"method": "ObjectMethods/btnMenu.4dm"
 				}
 			}

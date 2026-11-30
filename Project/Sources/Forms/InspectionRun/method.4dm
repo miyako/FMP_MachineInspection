@@ -35,4 +35,8 @@ Case of
 		OBJECT SET VISIBLE(*; "inpMemo"; False)
 		OBJECT SET VISIBLE(*; "lblPhoto"; False)
 		OBJECT SET VISIBLE(*; "inpPhoto"; False)
+		OBJECT SET VISIBLE(*; "btnPrev"; False)
+		OBJECT SET VISIBLE(*; "btnNext"; False)
+		OBJECT SET VISIBLE(*; "btnFinish"; False)
+		OBJECT SET VISIBLE(*; "btnCancel"; False)
 End case 

@@ -161,7 +161,9 @@
 								"text": "項目数"
 							}
 						}
-					]
+					],
+					"dataSource": "Form.inspections",
+					"listboxType": "collection"
 				},
 				"btnMenu": {
 					"type": "button",

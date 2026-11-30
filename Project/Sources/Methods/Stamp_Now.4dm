@@ -4,4 +4,4 @@
 
 #DECLARE() : Text
 
-return String(Current date; ISO date)+" "+String(Current time; HH MM SS)
+return String(Current date; "yyyy-MM-dd")+" "+String(Current time; HH MM SS)

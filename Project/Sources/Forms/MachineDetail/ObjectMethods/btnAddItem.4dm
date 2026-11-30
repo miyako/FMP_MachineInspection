@@ -3,7 +3,7 @@
 var $item : cs.InspectionItemsEntity
 
 // a new machine must be saved first: the item needs its id as foreign key
-If (Null(Form.machine.getKey()))
+If (Form.machine.getKey()=Null)
 	Form.machine.createdAt:=Stamp_Now()
 	Form.machine.modifiedAt:=Form.machine.createdAt
 	If (Not(Form.machine.save().success))
@@ -13,6 +13,7 @@ If (Null(Form.machine.getKey()))
 End if 
 
 $item:=ds.InspectionItems.new()
+$item.id:=Generate UUID
 $item.machineID:=Form.machine.getKey()
 $item.sortOrder:=Form.machine.inspectionItems.length+1
 OpenWindow("ItemDetail"; "点検項目を追加"; New object("item"; $item); True)

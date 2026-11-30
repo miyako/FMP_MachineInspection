@@ -1,6 +1,6 @@
 // 削除 — delete the item
 
-If (Null(Form.item.getKey()))
+If (Form.item.getKey()=Null)
 	// not saved yet: just close
 	CANCEL
 	return 
